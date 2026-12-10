@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-09T10:48:34 IST" name="Default suite" finished-at="2026-12-09T10:48:50 IST" duration-ms="16220">
+    <groups>
+    </groups>
+    <test started-at="2026-12-09T10:48:34 IST" name="Default test" finished-at="2026-12-09T10:48:50 IST" duration-ms="16220">
+      <class name="TestScripts.Tc_001_User_Is_Able_To_Add_Address_or_Not_Test">
+        <test-method is-config="true" signature="beforeSuite()[pri:0, instance:TestScripts.Tc_001_User_Is_Able_To_Add_Address_or_Not_Test@294425a7]" started-at="2026-12-09T10:48:34 IST" name="beforeSuite" finished-at="2026-12-09T10:48:34 IST" duration-ms="11" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeSuite -->
+        <test-method is-config="true" signature="beforeTest()[pri:0, instance:TestScripts.Tc_001_User_Is_Able_To_Add_Address_or_Not_Test@294425a7]" started-at="2026-12-09T10:48:34 IST" name="beforeTest" finished-at="2026-12-09T10:48:34 IST" duration-ms="249" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeTest -->
+        <test-method is-config="true" signature="beforeClass()[pri:0, instance:TestScripts.Tc_001_User_Is_Able_To_Add_Address_or_Not_Test@294425a7]" started-at="2026-12-09T10:48:34 IST" name="beforeClass" finished-at="2026-12-09T10:48:38 IST" duration-ms="3734" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeClass -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:TestScripts.Tc_001_User_Is_Able_To_Add_Address_or_Not_Test@294425a7]" started-at="2026-12-09T10:48:38 IST" name="beforeMethod" finished-at="2026-12-09T10:48:39 IST" duration-ms="1319" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="addAddress()[pri:0, instance:TestScripts.Tc_001_User_Is_Able_To_Add_Address_or_Not_Test@294425a7]" started-at="2026-12-09T10:48:39 IST" name="addAddress" finished-at="2026-12-09T10:48:46 IST" duration-ms="6490" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addAddress -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:TestScripts.Tc_001_User_Is_Able_To_Add_Address_or_Not_Test@294425a7]" started-at="2026-12-09T10:48:46 IST" name="afterMethod" finished-at="2026-12-09T10:48:46 IST" duration-ms="708" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="afterclass()[pri:0, instance:TestScripts.Tc_001_User_Is_Able_To_Add_Address_or_Not_Test@294425a7]" started-at="2026-12-09T10:48:46 IST" name="afterclass" finished-at="2026-12-09T10:48:50 IST" duration-ms="3343" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterclass -->
+        <test-method is-config="true" signature="afterTest()[pri:0, instance:TestScripts.Tc_001_User_Is_Able_To_Add_Address_or_Not_Test@294425a7]" started-at="2026-12-09T10:48:50 IST" name="afterTest" finished-at="2026-12-09T10:48:50 IST" duration-ms="328" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterTest -->
+        <test-method is-config="true" signature="afterSuite()[pri:0, instance:TestScripts.Tc_001_User_Is_Able_To_Add_Address_or_Not_Test@294425a7]" started-at="2026-12-09T10:48:50 IST" name="afterSuite" finished-at="2026-12-09T10:48:50 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterSuite -->
+      </class> <!-- TestScripts.Tc_001_User_Is_Able_To_Add_Address_or_Not_Test -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
