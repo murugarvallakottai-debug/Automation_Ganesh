@@ -69,6 +69,7 @@ public class Basetest_ConfigClass {
 	public void beforeClass() throws IOException {
 		System.out.println("Before Class");
 		//below 2 lines run on ecplise software and also cmd ....mvn test
+		
 		String browser = fileUtil.readDataFromPropertyFile("browserName");
 		String url = fileUtil.readDataFromPropertyFile("url");
 
