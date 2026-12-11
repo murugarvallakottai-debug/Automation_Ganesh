@@ -70,15 +70,15 @@ public class Basetest_ConfigClass {
 		System.out.println("Before Class");
 		//below 2 lines run on ecplise software and also cmd ....mvn test
 		
-		String browser = fileUtil.readDataFromPropertyFile("browserName");
-		String url = fileUtil.readDataFromPropertyFile("url");
+		//String browser = fileUtil.readDataFromPropertyFile("browserName");
+		//String url = fileUtil.readDataFromPropertyFile("url");
 
 		// //if we want to run these scripts execution in comment prompet..add below 2 lines....
 		// //it will execute only in cmd..or uncomment above 2 lines and execute in ecplise
 		// //In CMD promt (enter  mvntest -DbrowserName=edge -DbaseUrl=https://demowebshop.tricentis.com/)
 		
-		//String browser = System.getProperty("browserName");
-		//String url = System.getProperty("baseurl");
+		String browser = System.getProperty("browserName");
+		String url = System.getProperty("baseurl");
 		
 		if (browser.equalsIgnoreCase("chrome")) { // copy from crossbrowser
 			System.out.println("Chrome Browser");
