@@ -33,6 +33,8 @@ public class Tc_001_User_Is_Able_To_Add_Address_or_Not_Test extends Basetest_Con
         addAddressPage.getSaveBtn().click();
         
         Thread.sleep(3000);
+        
+        
         webDriverUtil.captureWebPageScreenshot(driver);
 	}
 
